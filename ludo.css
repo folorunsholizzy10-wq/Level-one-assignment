@@ -1,0 +1,52 @@
+table,
+td {
+    border: 2px solid black;
+    padding: 15px;
+    border-collapse: collapse;
+    margin: auto;
+}
+
+.first-bg {
+    background-image: url(chealsea.png);
+    background-size: contain;
+}
+
+.second-bg {
+    background-image: url(fcgv\ club.jfif);
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.third-bg {
+    background-image: url(manchester\ united.jfif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.fourth-bg {
+    background-image: url(bvb\ club.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.fifth-bg {
+    background-image: url(diceroller.jpg);
+    background-size: contain;
+}
+
+.bg-green {
+    background-color: green;
+}
+
+.bg-red {
+    background-color: red;
+}
+
+.bg-blue {
+    background-color: blue;
+}
+
+.bg-yellow {
+    background-color: yellow;
+}
